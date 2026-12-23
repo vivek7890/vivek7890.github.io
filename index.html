@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaisaSheets help</title><style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.6;color:#1f2937}
+header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+header img{width:48px;height:48px;border-radius:10px}
+nav a{margin-right:16px;color:#0f5132;font-weight:600;text-decoration:none}
+h1{font-size:28px;margin:8px 0}h2{font-size:20px;margin-top:28px}
+code{background:#f3f4f6;padding:1px 5px;border-radius:4px}
+footer{margin-top:40px;font-size:14px;color:#6b7280}
+</style></head><body>
+<header><img src="icon.png" alt="PaisaSheets logo"><strong style="font-size:22px">PaisaSheets</strong></header>
+<nav><a href="index.html">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<h1>PaisaSheets help</h1>
+<p>PaisaSheets is a free Google Sheets add-on that brings the latest Indian mutual fund NAVs into your sheet, with a ready portfolio tracker.</p>
+<h2>Getting started</h2>
+<ol>
+<li>Open a Google Sheet, then <b>Extensions &gt; PaisaSheets &gt; Insert portfolio tracker</b>.</li>
+<li>Type MF and an AMFI scheme code, or Stock and an NSE symbol, with your units and average buy price.</li>
+<li>Find a scheme code with <code>=MFSEARCH("fund name")</code> or the search box in <b>Extensions &gt; PaisaSheets &gt; Open PaisaSheets</b>.</li>
+</ol>
+<h2>Formulas</h2>
+<ul>
+<li><code>=MFNAV(code)</code>: latest NAV</li>
+<li><code>=MFNAME(code)</code>: scheme name</li>
+<li><code>=MFDATE(code)</code>: date of that NAV</li>
+<li><code>=MFSEARCH("words")</code>: find schemes</li>
+</ul>
+<h2>Common questions</h2>
+<p><b>A formula shows #NAME?</b> Open Extensions &gt; PaisaSheets once in that file, then try again.</p>
+<p><b>The NAV looks a day old.</b> AMFI publishes NAVs once a day, usually by night. Use Extensions &gt; PaisaSheets &gt; Refresh NAVs now.</p>
+<p><b>Scheme not found.</b> Check the code with MFSEARCH. Very old or closed schemes may not be in AMFI's file.</p>
+<h2>Contact</h2>
+<p>Email vivek.math52@gmail.com. I reply within 2 working days.</p>
+<footer>PaisaSheets is a free Google Sheets add-on made by Vivek Kumar. Contact: vivek.math52@gmail.com</footer>
+</body></html>
